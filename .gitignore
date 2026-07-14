@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vite/
+data/backup.json
+data/*.json
+*.log
+.env
+.env.local
+.git/
